@@ -1,1 +1,1 @@
-{"versionCode": 17, "versionName": "0.17", "apk": "A4Assistant-0.17.apk", "notes": "Potenza alle ruote calcolata con il peso della A4 Avant 3.0 TDI quattro S tronic (1725 kg) più persone e bagagli, da impostare separatamente. Le prove salvate vengono ricalcolate."}
+{"versionCode": 18, "versionName": "0.18", "apk": "A4Assistant-0.18.apk", "notes": "Corretto il collegamento con quadro, luci e gateway, che dalla 0.12 non partiva più. Sistemati o tolti i sensori con valori assurdi: pressione gasolio in bar, temperatura di uscita del FAP, tempo dall'ultima rigenerazione."}
