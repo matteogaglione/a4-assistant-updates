@@ -1,1 +1,1 @@
-{"versionCode": 18, "versionName": "0.18", "apk": "A4Assistant-0.18.apk", "notes": "Corretto il collegamento con quadro, luci e gateway, che dalla 0.12 non partiva più. Sistemati o tolti i sensori con valori assurdi: pressione gasolio in bar, temperatura di uscita del FAP, tempo dall'ultima rigenerazione."}
+{"versionCode": 19, "versionName": "0.19", "apk": "A4Assistant-0.19.apk", "notes": "Auto in 3D (A4 Avant restyling S line): esterno, raggi X, motore e guasti sul modello. Mappe dei viaggi in 3D. Ultimi valori visibili anche da scollegato. Home e menu rifatti."}
