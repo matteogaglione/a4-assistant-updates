@@ -1,1 +1,1 @@
-{"versionCode": 32, "versionName": "0.32", "apk": "A4Assistant-0.32.apk", "notes": "Tutti i sensori Audi si aggiornano da soli quando sei collegato, a rotazione: non serve più aprirli uno per uno. Una lettura su dieci in marcia, una su quattro da fermo."}
+{"versionCode": 33, "versionName": "0.33", "apk": "A4Assistant-0.33.apk", "notes": "Batteria: l'app si collega anche a quadro spento e misura tensione a riposo e minimo all'avviamento. In Auto, Salute, Batteria trovi l'elenco delle ultime accensioni. Corretta la misura a riposo che andava persa."}
