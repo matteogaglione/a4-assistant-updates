@@ -1,1 +1,1 @@
-{"versionCode": 31, "versionName": "0.31", "apk": "A4Assistant-0.31.apk", "notes": "Carburante: i litri nel serbatoio ora si leggono dal vivo. Sensori: ogni valore salvato mostra quando è stato letto, così una lettura vecchia non sembra attuale."}
+{"versionCode": 32, "versionName": "0.32", "apk": "A4Assistant-0.32.apk", "notes": "Tutti i sensori Audi si aggiornano da soli quando sei collegato, a rotazione: non serve più aprirli uno per uno. Una lettura su dieci in marcia, una su quattro da fermo."}
