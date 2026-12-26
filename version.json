@@ -1,1 +1,1 @@
-{"versionCode": 30, "versionName": "0.30", "apk": "A4Assistant-0.30.apk", "notes": "Quadro, gateway e luci: ora l'app usa la domanda giusta per leggere la loro codifica, dopo il report del 26 dicembre. Legge anche i loro errori, solo in lettura. Verifica compatibilità più affidabile."}
+{"versionCode": 31, "versionName": "0.31", "apk": "A4Assistant-0.31.apk", "notes": "Carburante: i litri nel serbatoio ora si leggono dal vivo. Sensori: ogni valore salvato mostra quando è stato letto, così una lettura vecchia non sembra attuale."}
